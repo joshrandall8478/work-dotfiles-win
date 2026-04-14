@@ -1,4 +1,4 @@
-# work-dotfiles-win
+# win-dotfiles
 
 
 
